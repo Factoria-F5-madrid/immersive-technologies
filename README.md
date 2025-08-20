@@ -1,4 +1,4 @@
-# Introducción a A-Frame y Tecnologías XR 🌐🎮
+# Introducción a Tecnologías Inmersivas y A-frame 🌐🎮
 
 ## Índice
 1. [¿Qué es XR, VR y AR?](#qué-es-xr-vr-y-ar)  
